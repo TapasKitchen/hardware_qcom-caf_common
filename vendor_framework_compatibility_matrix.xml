@@ -355,7 +355,7 @@ SPDX-License-Identifier: BSD-3-Clause-Clear.
     </hal>
     <hal format="hidl" optional="true">
         <name>com.quicinc.cne.server</name>
-        <version>2.0-2</version>
+        <version>2.0-3</version>
         <interface>
             <name>IServer</name>
             <instance>cnd</instance>
@@ -772,7 +772,7 @@ SPDX-License-Identifier: BSD-3-Clause-Clear.
     </hal>
     <hal format="aidl" optional="true">
         <name>vendor.qti.hardware.qconfig</name>
-        <version>1</version>
+        <version>1-5</version>
         <interface>
             <name>IQConfig</name>
             <instance>default</instance>
